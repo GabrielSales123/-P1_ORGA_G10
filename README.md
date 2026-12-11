@@ -46,6 +46,24 @@ Las funciones booleanas se simplificaron con ayuda de los mapas de Karnaugh, usa
 
 Abrir el archivo `.pdsprj` con Proteus 8 Professional y cambiar los interruptores de entrada para ver cada carácter deseado según las combinaciones válidas de la tabla.
 
+## Montaje físico
+
+El circuito se armó en protoboard siguiendo el diseño de Proteus. Cada segmento (a–g) se probó por separado antes de conectar el display completo.
+
+### Problemas encontrados y solución
+
+| Problema | Causa | Solución |
+|---|---|---|
+| Un segmento no enciende | Cable flojo en la protoboard | Revisar y presionar bien cada conexión |
+| El segmento enciende con la combinación equivocada | Cable conectado en la fila o pin incorrecto | Comparar el montaje con el diagrama de Proteus y corregir la conexión |
+| El LED no enciende aunque la lógica es correcta | LED conectado al revés | Verificar la polaridad (pata larga = ánodo) |
+
+### Recomendaciones
+
+- Armar y probar un segmento a la vez.
+- Usar cables cortos y de colores distintos para entradas, VCC y GND.
+- Verificar que todos los integrados (74LS08, 74LS32, 74LS04) tengan VCC en el pin 14 y GND en el pin 7.
+
 ## Integrantes / Colaboradores
 
 | Nombre | Carné |
