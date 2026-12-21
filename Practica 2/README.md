@@ -66,6 +66,18 @@ Las funciones lógicas del contador se obtuvieron a partir de la tabla de estado
 | Alimentación | Fuente estable de `5 V` |
 | Prototipado | Protoboard y placa PCB (módulo de reloj 555) |
 
+### Casos de prueba de la ALU (Sección B)
+ 
+| Caso | `A` | `B` | Control `A` | Control `B` | `S` | Resultado esperado | LED esperado |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1 | 9 | 9 | 0 | 0 | 0 | 18 (suma) | `A = B` |
+| 2 | 7 | 3 | 1 | 0 | 0 | 4 (resta) | `A > B` |
+| 3 | 9 | 9 | 0 | 1 | 0 | 81 (producto) | `A = B` |
+| 4 | 2 | 9 | 0 | 1 | 0 | 18 (producto) | `A < B` |
+| 5 | 8 | 6 | 0 | 1 | 0 | 48 (producto) | `A > B` |
+| 6 | 8 | 6 | 0 | 1 | 1 | 8 (mayor) | `A > B` |
+| 7 | 4 | 4 | 0 | 1 | 1 | 4 (mayor) | `A = B` |
+
 ## Archivos de Proteus
 
 | Archivo | Descripción |
